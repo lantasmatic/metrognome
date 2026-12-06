@@ -37,6 +37,7 @@ class BpmModule extends Module {
         this.input.setAttribute('placeholder', `${MIN_BPM} ~ ${MAX_BPM}`);
     }
 
+    // This feature is deprecated... for now...
     private computeAmplifyFactor(action: string, timestamp: number): number {
         if (action != 'increase' && action != 'decrease') {
             return 1.0;
@@ -64,9 +65,10 @@ class BpmModule extends Module {
     private onChangeBpm(event: ChangeBpmEvent): void {
         let bpm = this.bpm;
         const currentTimestamp = Date.now();
-        const factor = this.computeAmplifyFactor(event.action, currentTimestamp);
-
-        console.log(factor);
+        
+        // This factor is sometimes annoying, disable it temporarily...
+        // const factor = this.computeAmplifyFactor(event.action, currentTimestamp);
+        const factor = 1.0;
 
         if (event.action === 'increase') {
             bpm = Math.ceil(bpm + event.value * factor);
