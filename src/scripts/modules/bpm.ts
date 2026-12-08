@@ -65,7 +65,7 @@ class BpmModule extends Module {
     private onChangeBpm(event: ChangeBpmEvent): void {
         let bpm = this.bpm;
         const currentTimestamp = Date.now();
-        
+
         // This factor is sometimes annoying, disable it temporarily...
         // const factor = this.computeAmplifyFactor(event.action, currentTimestamp);
         const factor = 1.0;
