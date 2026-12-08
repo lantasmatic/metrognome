@@ -1,0 +1,17 @@
+{
+    "version": "1.7.0",
+    "date": "2026-12-06",
+    "changelog": [
+        {
+            "en": "Add support for iPhone Duo",
+            "zh": "添加对 iPhone Duo 的支持",
+            "ru": "Добавить поддержку iPhone Duo"
+        },
+        {
+            "en": "Improve user experience",
+            "zh": "改善用户体验",
+            "ru": "Улучшить пользовательский опыт"
+        }
+    ],
+    "android": "https://tonys-studio-1308383348.cos.ap-beijing.myqcloud.com/apps/metrognome/1.7.0/metrognome-1.7.0.apk"
+}

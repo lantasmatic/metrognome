@@ -1,6 +1,6 @@
 {
     "name": "metrognome",
-    "version": "1.6.0",
+    "version": "1.7.0",
     "description": "Clean and simple metronome app",
     "type": "module",
     "keywords": [
@@ -44,9 +44,9 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/Lord-Turmoil/metrognome"
+        "url": "https://github.com/lantasmatic/metrognome"
     },
     "bugs": {
-        "url": "https://github.com/Lord-Turmoil/metrognome/issues"
+        "url": "https://github.com/lantasmatic/metrognome/issues"
     }
 }

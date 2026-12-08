@@ -13,8 +13,8 @@ export interface VersionMeta {
     android?: string;
 }
 
-export const CURRENT_VERSION = '1.6.0';
-export const PRERELEASE_VERSION = '1.6.0';
+export const CURRENT_VERSION = '1.7.0';
+export const PRERELEASE_VERSION = '1.7.0';
 
 function isRecord(value: unknown): value is Record<string, unknown> {
     return typeof value === 'object' && value !== null;
