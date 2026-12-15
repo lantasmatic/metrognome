@@ -1,0 +1,40 @@
+PODS:
+  - AashuDubeyCapacitorStatusbarSafeArea (5.0.0):
+    - Capacitor
+  - Capacitor (8.6.0):
+    - CapacitorCordova
+  - CapacitorCommunityKeepAwake (8.0.1):
+    - Capacitor
+  - CapacitorCordova (8.6.0)
+  - CapacitorMetronomeBackground (1.1.0):
+    - Capacitor
+
+DEPENDENCIES:
+  - "AashuDubeyCapacitorStatusbarSafeArea (from `../../node_modules/@aashu-dubey/capacitor-statusbar-safe-area`)"
+  - "Capacitor (from `../../node_modules/@capacitor/ios`)"
+  - "CapacitorCommunityKeepAwake (from `../../node_modules/@capacitor-community/keep-awake`)"
+  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
+  - CapacitorMetronomeBackground (from `../../plugins/capacitor-metronome-background`)
+
+EXTERNAL SOURCES:
+  AashuDubeyCapacitorStatusbarSafeArea:
+    :path: "../../node_modules/@aashu-dubey/capacitor-statusbar-safe-area"
+  Capacitor:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorCommunityKeepAwake:
+    :path: "../../node_modules/@capacitor-community/keep-awake"
+  CapacitorCordova:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorMetronomeBackground:
+    :path: "../../plugins/capacitor-metronome-background"
+
+SPEC CHECKSUMS:
+  AashuDubeyCapacitorStatusbarSafeArea: 8265344874d5ae133a02a7ef0a2a984f2c0fe808
+  Capacitor: 62cab4ab4ba04ea925576ddd1be188869e90d9ea
+  CapacitorCommunityKeepAwake: d41922812644562e94a79acaf7f41e6d9413af8c
+  CapacitorCordova: 922f0a94dae286165215f0c7cf16fbde662d5ee4
+  CapacitorMetronomeBackground: 7739575707915cf2c901a3a11387ce7a09ee786f
+
+PODFILE CHECKSUM: d872c69049898484cf7aad8f4d360334dd132dce
+
+COCOAPODS: 1.17.0
