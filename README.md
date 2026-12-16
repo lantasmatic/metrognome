@@ -16,7 +16,7 @@ This project aims to provide a minimalist metronome for musicians without any un
 
 - [x] [Web App](https://metro.tonys-studio.top/)
 - [x] [Android App](https://github.com/lantasmatic/metrognome/releases/latest/download/metrognome-1.7.0.apk)
-- [x] [iOS App (CN)](https://apps.apple.com/cn/app/%E8%AF%BA%E5%A7%86%E8%8A%82%E6%8B%8D%E5%99%A8-metrognome/id6753041104)
+- [x] [iOS App](https://apps.apple.com/app/metrognome-the-metronome/id6753041104)
 
 <div style="text-align: center;">
     <img src="assets/readme-1.jpg" alt="Metrognome Screenshot 1" width="150">
